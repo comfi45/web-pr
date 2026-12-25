@@ -1,0 +1,87 @@
+/* Базовые настройки шрифта и размера обычного текста */
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+/* Однотонная фоновая заливка всей страницы */
+body {
+    background: #eef2f5;
+}
+
+/* Иерархия размеров заголовков */
+h1 {
+    font-size: 24px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 18px;
+}
+/* Оформление меню */
+nav ul {
+    background: #3b82f6;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    padding: 10px 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.skills, .courses {
+    display: flex;
+    gap: 20px;
+}
+
+.skills article, .courses article {
+    flex: 1;
+}
+
+.skill-img {
+    width: 80px;
+    height: 80px;
+    background-size: cover;
+}
+.cert-img{
+    width: 220px;
+    height: 150px;
+    background-size: cover;
+}
+.s1 {background-image: url("../img/no-image.jpg");}
+.s2 {background-image: url("../img/no-image.jpg");}
+.s3 {background-image: url("../img/no-image3.webp");}
+
+.c1 {background-image: url("../img/no-image2.png");}
+.c2 {background-image: url("../img/no-image2.png");}
+
+/* Колонки и картинки для страницы новостей */
+.content{
+    display: flex;
+    gap: 20px;
+
+}
+main {
+    width: 70%;
+}
+
+aside{
+    width: 30%;
+}
+.prew{
+    width: 200px;
+    height: 120px;
+    background-size: cover;
+}
+
+.new1 {background-image: url("../img/no-image.jpg");}
+.new2 {background-image: url("../img/no-image2.png");}
+.new3 {background-image: url("../img/no-image3.webp");}

@@ -4,17 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Клементьев: главная</title>
+     <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
     <!-- Шапка сайта -->
     <header>    
         <h1>Персональный сайт Клементьева Никиты</h1>
         <nav>
-            <a href="index.html">главная</a>
-            <a href="pages/news.html">новости</a>
-            <a href="pages/personal.html" >Личный кабинет</a>
-            <a href="pages/works/work.html">Мои Работы</a>
-        </nav>
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="pages/news.html">Новости</a></li>
+        <li><a href="pages/personal.html">Личный кабинет</a></li>
+        <li><a href="pages/works/work.html">Мои работы</a></li>
+        <li><a href="pages/login.html">Вход</a></li>
+        <li><a href="pages/register.html">Регистрация</a></li>
+    </ul>
+</nav>
+
     </header>
     <!-- Основная часть -->
     <main>
@@ -24,35 +30,42 @@
         </section>
 
         <section>
+             <h2>Мои навыки</h2>
+            <div class="skills">
             <article>
-            <h2>Мои навыки</h2>
-            <img src="img/no-image.jpg" alt="Вёрстка на HTML5" height="100">
+           
+          
+            <div class="skill-img s1"></div>
             <h3>Вёрстка на HTML5</h3>
             </article>
-
+       
              <article>
-                <img src="img/no-image.jpg" alt="Работа в VS Code" height="100">
+                <div class="skill-img s2"></div>
                 <h3>Работа в VS Code</h3>
             </article>
             
          
             <article>
-                <img src="img/no-image3.webp" alt="Работа с графикой" height="100">
-                <h3>Работа с графикой<</h3>
+                <div class="skill-img s3"></div>
+                <h3>Работа с графикой</h3>
             </article>
-           
+            </div>
         </section>
         
         <section>
             <h2>пройденные курсы</h2>
+            <div class="courses">
             <article>
                 <h3>курс 1: ...</h3>
-                <img src="img/no-image2.png" height="100">
+                <div class="cert-img c1"></div>
             </article>
+          
             <article>
                 <h3>курс 2: ...</h3>
+               <div class="cert-img c2"></div>
 
             </article>
+              </div>
         </section>
     </main>
 
@@ -62,3 +75,14 @@
     </footer>
 </body>
 </html>
+<!--
+1. `** — верхняя шапка страницы (включает главное меню или заголовок/ссылку возврата к списку работ).
+2. <nav> — навигационное меню со ссылками (Главная, О нас, Услуги, Контакты).
+3. <main> — основное уникальное содержимое страницы (от заголовка «Кто мы такие?» до конца раздела «Полезные статьи»).
+4. ** — отдельные смысловые разделы внутри ` («Кто мы такие?», «Наши услуги», «Полезные статьи»).
+5. <article> — две независимые карточки статей внутри раздела «Полезные статьи» (каждая со своим заголовком, датой и текстом).
+6. <time> — семантический тег для даты публикации внутри каждой статьи (Опубликовано: <time datetime="2020-11-31">31.11.2020</time>).
+7. <aside> — побочный блок «Наши партнеры» с тремя картинками.
+8. <footer> — нижний подвал страницы с блоком «Наши контакты».
+9. <address> — семантический тег специально для контактной информации внутри <footer> (адрес, телефон, e-mail).
+-->

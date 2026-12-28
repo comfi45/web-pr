@@ -1,0 +1,68 @@
+/* Шрифт и фон всей страницы */
+* {
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #f0f2f5;
+}
+
+/* Шапка и меню в одну строку */
+header {
+    background-color: #2c3e50;
+    padding: 15px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+
+/* Две колонки: основная часть (70%) и сайдбар (30%) */
+.wrapper {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+main {
+    width: 70%;
+}
+
+aside {
+    width: 30%;
+    background-color: white;
+    padding: 15px;
+}
+
+/* Карточки разделов и статей */
+section {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+article {
+    background-color: #f8f9fa;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+/* Подвал и контакты */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+}
+
+address {
+    font-style: normal;
+}
